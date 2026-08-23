@@ -11,56 +11,68 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨🏽‍💻</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a href="#top" class="brand">Shankar Kumar</a>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
-      <span></span><span></span><span></span>
-    </button>
+<div class="titlebar">
+  <div class="wrap titlebar-inner">
+    <div class="titlebar-left">
+      <div class="dots"><span></span><span></span><span></span></div>
+      <p class="path"><a href="#top">~/shankar-kumar</a><span class="sep">/</span>portfolio.sh</p>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">menu</button>
     <nav class="primary-nav" id="primaryNav">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#education">education</a>
+      <a href="#contact" class="cta">contact</a>
     </nav>
   </div>
-</header>
+</div>
 
 <main id="main">
 
   <section class="hero" id="top">
-    <div class="wrap hero-inner">
-      <img class="hero-photo" src="assets/avatar.jpg" alt="Portrait of Shankar Kumar" width="120" height="120">
-      <p class="eyebrow">Engineering Leader · AI Platform Engineering · Data &amp; Cloud Engineering · Distributed Systems</p>
-      <h1>Shankar Kumar</h1>
-      <p class="hero-lede">
-        Engineering leader with extensive experience building and scaling AI-native SaaS products,
-        cloud platforms, enterprise data systems, and distributed architectures. I lead global
-        engineering organizations, define technology strategy, and stay hands-on — from platform
-        architecture to agentic AI systems — delivering customer-facing platforms used by millions
-        across healthcare, education, finance, and enterprise software.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#contact">Get in touch</a>
-        <a class="btn btn-ghost" href="https://github.com/shkumar45" target="_blank" rel="noopener">GitHub ↗</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/shankar20kumar/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <div class="wrap hero-grid">
+      <img class="avatar-block" src="assets/avatar.jpg" alt="Portrait of Shankar Kumar" width="108" height="108">
+      <div>
+        <p class="eyebrow"><span class="slash">//</span> Engineering Leader · AI Platform Engineering · Data &amp; Cloud Engineering · Distributed Systems</p>
+        <h1>Shankar Kumar<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="hero-role">$ whoami</p>
+
+        <div class="terminal-panel">
+          <div class="tp-head">bio.txt — read-only</div>
+          <p class="tp-body">
+            Engineering leader with extensive experience building and scaling AI-native SaaS products,
+            cloud platforms, enterprise data systems, and distributed architectures. I lead global
+            engineering organizations, define technology strategy, and stay hands-on — from platform
+            architecture to agentic AI systems — delivering customer-facing platforms used by millions
+            across healthcare, education, finance, and enterprise software.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact"><span class="prompt">$</span> get-in-touch</a>
+          <a class="btn" href="https://github.com/shkumar45" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+          <a class="btn" href="https://www.linkedin.com/in/shankar20kumar/" target="_blank" rel="noopener"><span class="prompt">$</span> open linkedin</a>
+        </div>
+        <p class="hero-location"><span class="prompt">$</span> geoip --self &nbsp;→&nbsp; San Francisco Bay Area</p>
       </div>
-      <p class="hero-location">San Francisco Bay Area</p>
     </div>
   </section>
 
   <section id="about" class="section">
     <div class="wrap">
-      <h2 class="section-title"><span class="kicker">01</span>About</h2>
+      <div class="section-head">
+        <p class="cmd-line"><span class="prompt">$</span> <span class="cmd">cat about.md</span></p>
+        <h2 class="section-title">About</h2>
+      </div>
       <div class="about-grid">
         <p class="about-copy">
           Hands-on technical leader with expertise in platform architecture, AI-powered applications,
@@ -82,21 +94,28 @@
     </div>
   </section>
 
-  <section id="experience" class="section section-alt">
+  <section id="experience" class="section">
     <div class="wrap">
-      <h2 class="section-title"><span class="kicker">02</span>Experience</h2>
+      <div class="section-head">
+        <p class="cmd-line"><span class="prompt">$</span> <span class="cmd">git log --stat --reverse experience/</span></p>
+        <h2 class="section-title">Experience</h2>
+      </div>
 
-      <div class="timeline">
+      <div class="gitlog">
 
-        <article class="job">
-          <div class="job-head">
+        <article class="commit">
+          <div class="commit-meta">
+            <div><span class="hash">commit a3f9c1e</span></div>
+            <div><span class="field">Author:</span> Shankar Kumar</div>
+            <div><span class="field">Date:</span> Jan 2023 — Jul 2026</div>
+          </div>
+          <div class="commit-head">
             <div>
               <h3>Software Engineering Manager</h3>
-              <p class="job-company">Autodesk · San Francisco, CA</p>
+              <p class="commit-company">Autodesk · San Francisco, CA</p>
             </div>
-            <p class="job-dates">Jan 2023 — Jul 2026</p>
           </div>
-          <ul class="job-bullets">
+          <ul class="diff">
             <li>Led two globally distributed engineering teams responsible for cloud-native platforms, enterprise APIs, data services, and AI-powered applications, improving platform reliability to 99.99%.</li>
             <li>Designed and delivered an Agentic AI Orchestration platform leveraging LLMs, RAG, MCP tool execution, evaluation frameworks, prompt management, and production observability for Autodesk Connected Admin.</li>
             <li>Architected scalable batch and streaming data platforms using Airflow, Spark, Kafka, Kinesis, AWS, Python, and Java.</li>
@@ -105,15 +124,19 @@
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-head">
+        <article class="commit">
+          <div class="commit-meta">
+            <div><span class="hash">commit 7b2d84a</span></div>
+            <div><span class="field">Author:</span> Shankar Kumar</div>
+            <div><span class="field">Date:</span> May 2019 — Oct 2022</div>
+          </div>
+          <div class="commit-head">
             <div>
               <h3>Senior Manager</h3>
-              <p class="job-company">Turnitin · Oakland, CA</p>
+              <p class="commit-company">Turnitin · Oakland, CA</p>
             </div>
-            <p class="job-dates">May 2019 — Oct 2022</p>
           </div>
-          <ul class="job-bullets">
+          <ul class="diff">
             <li>Led globally distributed teams of engineering managers and senior engineers delivering highly available cloud services supporting millions of students and educators.</li>
             <li>Incubated and led development of Authorship, an AI/ML-powered product for verifying originality beyond traditional plagiarism detection.</li>
             <li>Modernized cloud platform architecture, CI/CD pipelines, and engineering practices to improve delivery velocity and operational excellence.</li>
@@ -121,45 +144,57 @@
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-head">
+        <article class="commit">
+          <div class="commit-meta">
+            <div><span class="hash">commit e19f0c3</span></div>
+            <div><span class="field">Author:</span> Shankar Kumar</div>
+            <div><span class="field">Date:</span> Jan 2019 — May 2019</div>
+          </div>
+          <div class="commit-head">
             <div>
               <h3>Director, B2B Integration</h3>
-              <p class="job-company">FliptRx · Jersey City, NJ</p>
+              <p class="commit-company">FliptRx · Jersey City, NJ</p>
             </div>
-            <p class="job-dates">Jan 2019 — May 2019</p>
           </div>
-          <ul class="job-bullets">
+          <ul class="diff">
             <li>Built and led a cross-functional engineering team responsible for secure APIs, pharmacy claims processing, payer integrations, and production operations.</li>
             <li>Designed a HIPAA-compliant healthcare integration platform enabling secure interoperability across pharmacies, PBMs, and payer systems.</li>
             <li>Introduced Agile development practices, standardized SDLC processes, and improved engineering delivery.</li>
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-head">
+        <article class="commit">
+          <div class="commit-meta">
+            <div><span class="hash">commit 4c7a2b9</span></div>
+            <div><span class="field">Author:</span> Shankar Kumar</div>
+            <div><span class="field">Date:</span> Feb 2014 — Nov 2018</div>
+          </div>
+          <div class="commit-head">
             <div>
               <h3>Manager, Software Engineering</h3>
-              <p class="job-company">ICE Mortgage Technology (formerly Ellie Mae) · Pleasanton, CA</p>
+              <p class="commit-company">ICE Mortgage Technology (formerly Ellie Mae) · Pleasanton, CA</p>
             </div>
-            <p class="job-dates">Feb 2014 — Nov 2018</p>
           </div>
-          <ul class="job-bullets">
+          <ul class="diff">
             <li>Led modernization of the legacy Encompass Product &amp; Pricing platform into scalable APIs, pricing services, and enterprise integration capabilities.</li>
             <li>Re-architected the pricing engine using Entity Framework and a configurable rules engine, improving pricing recommendation accuracy by 50%.</li>
             <li>Improved platform availability to 99.99% through observability, deployment automation, and operational excellence initiatives.</li>
           </ul>
         </article>
 
-        <article class="job">
-          <div class="job-head">
+        <article class="commit">
+          <div class="commit-meta">
+            <div><span class="hash">commit 0d8e5f1</span></div>
+            <div><span class="field">Author:</span> Shankar Kumar</div>
+            <div><span class="field">Date:</span> Sep 2007 — Oct 2013</div>
+          </div>
+          <div class="commit-head">
             <div>
               <h3>Team Lead</h3>
-              <p class="job-company">Molina Healthcare · Long Beach, CA</p>
+              <p class="commit-company">Molina Healthcare · Long Beach, CA</p>
             </div>
-            <p class="job-dates">Sep 2007 — Oct 2013</p>
           </div>
-          <ul class="job-bullets">
+          <ul class="diff">
             <li>Led engineering of enterprise interoperability platforms supporting inbound HIPAA X12 transactions, payer-provider integrations, and mission-critical healthcare systems using Microsoft BizTalk Server &amp; QNXT.</li>
             <li>Improved SDLC and CI/CD processes, increasing engineering productivity by 25%.</li>
             <li>Designed highly available SOA integration services supporting healthcare claims workflows.</li>
@@ -172,11 +207,14 @@
 
   <section id="skills" class="section">
     <div class="wrap">
-      <h2 class="section-title"><span class="kicker">03</span>Skills</h2>
+      <div class="section-head">
+        <p class="cmd-line"><span class="prompt">$</span> <span class="cmd">ls -la skills/</span></p>
+        <h2 class="section-title">Skills</h2>
+      </div>
       <div class="skills-grid">
 
         <div class="skill-group">
-          <h3>AI Engineering</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> ai-engineering/</h3>
           <ul class="tag-list">
             <li>OpenAI</li><li>LLMs</li><li>Agentic Workflows</li><li>MCP</li><li>RAG</li>
             <li>LangChain / LangGraph</li><li>Prompt Engineering</li><li>Vector Search</li>
@@ -186,7 +224,7 @@
         </div>
 
         <div class="skill-group">
-          <h3>Cloud &amp; Infrastructure</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> cloud-infra/</h3>
           <ul class="tag-list">
             <li>AWS (EC2, EKS, Lambda, DynamoDB, SQS, Step Functions)</li>
             <li>Kubernetes</li><li>Docker</li><li>Terraform</li><li>CloudFormation</li>
@@ -195,7 +233,7 @@
         </div>
 
         <div class="skill-group">
-          <h3>Data Platforms</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> data-platforms/</h3>
           <ul class="tag-list">
             <li>Airflow</li><li>Spark</li><li>Kafka</li><li>Kinesis</li><li>Snowflake</li>
             <li>Apache Iceberg</li><li>CDC</li><li>Fivetran</li><li>Flink</li>
@@ -203,28 +241,28 @@
         </div>
 
         <div class="skill-group">
-          <h3>Languages &amp; APIs</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> languages-apis/</h3>
           <ul class="tag-list">
             <li>Python</li><li>Java</li><li>C#</li><li>.NET</li><li>REST</li><li>GraphQL</li>
           </ul>
         </div>
 
         <div class="skill-group">
-          <h3>Databases</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> databases/</h3>
           <ul class="tag-list">
             <li>PostgreSQL</li><li>SQL Server</li><li>Redis</li><li>CockroachDB</li><li>DynamoDB</li>
           </ul>
         </div>
 
         <div class="skill-group">
-          <h3>DevOps</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> devops/</h3>
           <ul class="tag-list">
             <li>Jenkins</li><li>CI/CD</li><li>GitHub</li>
           </ul>
         </div>
 
         <div class="skill-group">
-          <h3>Frontend &amp; Reporting</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> frontend-reporting/</h3>
           <ul class="tag-list">
             <li>React</li><li>TypeScript</li><li>Angular</li><li>Material UI</li>
             <li>Power BI</li><li>Tableau</li><li>Highcharts</li><li>Self-Service Analytics</li>
@@ -232,7 +270,7 @@
         </div>
 
         <div class="skill-group">
-          <h3>AI-Assisted Development</h3>
+          <h3 class="dirname"><span class="accent">drwxr-xr-x</span> ai-assisted-dev/</h3>
           <ul class="tag-list">
             <li>Claude Code</li><li>Cursor</li><li>GitHub Copilot</li>
           </ul>
@@ -242,79 +280,131 @@
     </div>
   </section>
 
-  <section id="projects" class="section section-alt">
+  <section id="projects" class="section">
     <div class="wrap">
-      <h2 class="section-title"><span class="kicker">04</span>Projects</h2>
-      <p class="section-lede">A few hands-on builds exploring agentic AI patterns — the same LangGraph, RAG, and LLMOps concepts I apply at platform scale, at personal-project scale.</p>
+      <div class="section-head">
+        <p class="cmd-line"><span class="prompt">$</span> <span class="cmd">ls ~/projects</span></p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-lede">A few hands-on builds exploring agentic AI patterns — the same LangGraph, RAG, and LLMOps concepts I apply at platform scale, at personal-project scale.</p>
+      </div>
 
       <div class="project-grid">
 
         <article class="project-card">
-          <h3>LangGraph Chatbot</h3>
-          <p>A conversational chatbot built with LangGraph and Streamlit. Streams responses from an OpenAI model and persists chat history across sessions with a SQLite-backed checkpointer, so past threads can be reopened from the sidebar.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#3776ab"></span><span>Python</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">langgraph-chatbot/</span>
           </div>
-          <div class="project-links">
-            <a class="project-link" href="https://langgraph-chatbot-7non.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a>
-            <a class="project-link" href="https://github.com/shkumar45/langgraph-chatbot" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>LangGraph Chatbot</h3>
+            <p>A conversational chatbot built with LangGraph and Streamlit. Streams responses from an OpenAI model and persists chat history across sessions with a SQLite-backed checkpointer, so past threads can be reopened from the sidebar.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#5b9fd8"></span><span>Python</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://langgraph-chatbot-7non.onrender.com/" target="_blank" rel="noopener"><span class="prompt">$</span> run demo</a>
+              <a class="project-link" href="https://github.com/shkumar45/langgraph-chatbot" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
           </div>
         </article>
 
         <article class="project-card">
-          <h3>AI Travel Agent</h3>
-          <p>A conversational travel agent built with LangGraph and OpenAI. Gathers trip requirements, searches flight offers via the Duffel API, books only after confirmation, and generates a day-by-day itinerary — with Google sign-in for short- and long-term memory across sessions.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#3776ab"></span><span>Python</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">ai-travel-agent/</span>
           </div>
-          <a class="project-link" href="https://github.com/shkumar45/ai-travel-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>AI Travel Agent</h3>
+            <p>A conversational travel agent built with LangGraph and OpenAI. Gathers trip requirements, searches flight offers via the Duffel API, books only after confirmation, and generates a day-by-day itinerary — with Google sign-in for short- and long-term memory across sessions.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#5b9fd8"></span><span>Python</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/shkumar45/ai-travel-agent" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
+          </div>
         </article>
 
         <article class="project-card">
-          <h3>Enterprise Data Platform</h3>
-          <p>A reference implementation of enterprise data-platform patterns — batch and streaming pipelines, orchestration, and lakehouse-style storage — mirroring the architecture used in production platform work.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#3776ab"></span><span>Python</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">enterprise-data-platform/</span>
           </div>
-          <a class="project-link" href="https://github.com/shkumar45/enterprise-data-platform" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>Enterprise Data Platform</h3>
+            <p>A reference implementation of enterprise data-platform patterns — batch and streaming pipelines, orchestration, and lakehouse-style storage — mirroring the architecture used in production platform work.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#5b9fd8"></span><span>Python</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/shkumar45/enterprise-data-platform" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
+          </div>
         </article>
 
         <article class="project-card">
-          <h3>LangGraph Notebooks</h3>
-          <p>A working set of Jupyter notebooks exploring LangGraph fundamentals — graph state, nodes, edges, and checkpointing patterns for building agentic workflows.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#f37626"></span><span>Jupyter Notebook</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">langgraph-notebooks/</span>
           </div>
-          <a class="project-link" href="https://github.com/shkumar45/langgraph" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>LangGraph Notebooks</h3>
+            <p>A working set of Jupyter notebooks exploring LangGraph fundamentals — graph state, nodes, edges, and checkpointing patterns for building agentic workflows.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#f0b562"></span><span>Jupyter Notebook</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/shkumar45/langgraph" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
+          </div>
         </article>
 
         <article class="project-card">
-          <h3>LangChain Structured Output</h3>
-          <p>Focused examples of getting reliable, schema-constrained structured output from LLMs using LangChain — a building block for production-grade agentic tool calling.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#3776ab"></span><span>Python</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">langchain-structured-output/</span>
           </div>
-          <a class="project-link" href="https://github.com/shkumar45/langchain-structured-output" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>LangChain Structured Output</h3>
+            <p>Focused examples of getting reliable, schema-constrained structured output from LLMs using LangChain — a building block for production-grade agentic tool calling.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#5b9fd8"></span><span>Python</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/shkumar45/langchain-structured-output" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
+          </div>
         </article>
 
         <article class="project-card">
-          <h3>AI Agent</h3>
-          <p>An experimental agent built against the Gemini API, used to prototype agent design patterns outside the OpenAI/LangChain stack.</p>
-          <div class="project-meta">
-            <span class="lang-dot" style="--dot:#f37626"></span><span>Jupyter Notebook</span>
+          <div class="pc-head">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="pc-filename">ai-agent/</span>
           </div>
-          <a class="project-link" href="https://github.com/shkumar45/ai-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+          <div class="pc-body">
+            <h3>AI Agent</h3>
+            <p>An experimental agent built against the Gemini API, used to prototype agent design patterns outside the OpenAI/LangChain stack.</p>
+            <div class="project-meta">
+              <span class="lang-dot" style="--dot:#f0b562"></span><span>Jupyter Notebook</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/shkumar45/ai-agent" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+            </div>
+          </div>
         </article>
 
       </div>
 
-      <p class="more-projects">More on <a href="https://github.com/shkumar45?tab=repositories" target="_blank" rel="noopener">github.com/shkumar45 ↗</a></p>
+      <p class="more-projects"><span class="prompt" style="color:var(--accent)">$</span> open github.com/shkumar45<a href="https://github.com/shkumar45?tab=repositories" target="_blank" rel="noopener"> → more repositories</a></p>
     </div>
   </section>
 
   <section id="education" class="section">
     <div class="wrap">
-      <h2 class="section-title"><span class="kicker">05</span>Education &amp; Certifications</h2>
+      <div class="section-head">
+        <p class="cmd-line"><span class="prompt">$</span> <span class="cmd">cat credentials.txt</span></p>
+        <h2 class="section-title">Education &amp; Certifications</h2>
+      </div>
       <div class="edu-grid">
         <div class="edu-card">
           <h3>MBA</h3>
@@ -334,12 +424,15 @@
 
   <section id="contact" class="section section-contact">
     <div class="wrap contact-inner">
-      <h2 class="section-title"><span class="kicker">06</span>Get in touch</h2>
-      <p class="section-lede">Open to conversations about engineering leadership, AI platform strategy, or interesting problems in distributed systems.</p>
-      <div class="contact-links">
-        <a class="btn btn-primary" href="mailto:kumar.shankar@gmail.com">Email me ↗</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/shankar20kumar/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a class="btn btn-ghost" href="https://github.com/shkumar45" target="_blank" rel="noopener">GitHub ↗</a>
+      <p class="cmd-line" style="justify-content:center; display:flex;"><span class="prompt">$</span> <span class="cmd">./contact.sh --run</span></p>
+      <h2 class="section-title">Get in touch</h2>
+      <div class="contact-panel">
+        <p class="section-lede" style="margin:0;">Open to conversations about engineering leadership, AI platform strategy, or interesting problems in distributed systems.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:kumar.shankar@gmail.com"><span class="prompt">$</span> send-email</a>
+          <a class="btn" href="https://www.linkedin.com/in/shankar20kumar/" target="_blank" rel="noopener"><span class="prompt">$</span> open linkedin</a>
+          <a class="btn" href="https://github.com/shkumar45" target="_blank" rel="noopener"><span class="prompt">$</span> open github</a>
+        </div>
       </div>
     </div>
   </section>
@@ -348,7 +441,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>© <span id="year"></span> Shankar Kumar. Built with plain HTML, CSS &amp; JS, hosted on Render.</p>
+    <p><span class="ok">✓ build complete</span> · 0 errors, 0 warnings · © <span id="year"></span> Shankar Kumar</p>
   </div>
 </footer>
 
